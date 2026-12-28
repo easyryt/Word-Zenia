@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0faf5">
+  <title>Privacy Policy for Word Zenia</title>
+  <meta name="description" content="Learn how Word Zenia and its advertising and analytics services handle information, and how to contact the developer about privacy.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23058060'/%3E%3Cpath d='M8 12l6 17 6-13 6 13 6-17' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172f2b;
+      --body: #40534f;
+      --green: #087956;
+      --line: #dfeae5;
+      --mint: #e5f7ee;
+      --display: "Trebuchet MS", "Avenir Next", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body {
+      margin: 0;
+      color: var(--body);
+      background: white;
+      font: 1.0625rem/1.72 "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { color: #06533f; }
+    :focus-visible { outline: 3px solid #117b5f; outline-offset: 4px; }
+    h1, h2, p, ul, dl, dd, ol { margin: 0; }
+    h1, h2, .brand { color: var(--ink); font-family: var(--display); }
+    .wrap { width: min(1112px, 88%); margin-inline: auto; }
+    .row { display: flex; align-items: center; justify-content: space-between; }
+    .icon {
+      width: 1.2em;
+      height: 1.2em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none;
+    }
+    .topbar { padding-block: 19px; }
+    .brand {
+      display: flex;
+      gap: 11px;
+      align-items: center;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -.05em;
+    }
+    .brand b { color: var(--green); }
+    .print, .back, .date, .contents-title {
+      display: inline-flex;
+      align-items: center;
+      gap: .6em;
+      font-size: .9375rem;
+      font-weight: 600;
+    }
+    .print {
+      background: white;
+      color: var(--ink);
+      padding: 10px 17px;
+      border: 1px solid #cfdfd7;
+      border-radius: 12px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .print:hover { background: #f6fbf8; border-color: #9cc5b5; }
+    .hero { background: #effaf4; border-block: 1px solid #e1f2e8; }
+    .hero-inner { padding-block: 52px; gap: 24px; }
+    h1 {
+      font-size: clamp(3rem, 5.1vw, 4.25rem);
+      letter-spacing: -.055em;
+      line-height: 1.06;
+    }
+    h1 span { display: block; color: var(--green); }
+    .date { display: flex; margin-top: 24px; color: #406257; font-weight: 500; }
+    .date svg { color: var(--green); }
+    .puzzle {
+      width: min(43%, 420px);
+      margin: -34px 2% -34px 0;
+      font: 700 21px var(--display);
+      text-anchor: middle;
+      user-select: none;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: clamp(40px, 6.6vw, 92px);
+      align-items: start;
+      padding-block: 56px 48px;
+    }
+    nav { position: sticky; top: 28px; max-height: calc(100vh - 56px); overflow: auto; }
+    .contents-title {
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 1.0625rem;
+      margin-bottom: 17px;
+      gap: 11px;
+    }
+    .contents-title svg { color: var(--green); }
+    summary { list-style: none; cursor: pointer; }
+    summary::-webkit-details-marker { display: none; }
+    summary .chevron { margin-left: auto; width: 1em; }
+    details[open] .chevron { transform: rotate(180deg); }
+    nav ol { list-style: none; padding: 0; }
+    nav a {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 11px 10px 11px 14px;
+      line-height: 1.4;
+      font-size: .9375rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: #49605a;
+      border-left: 2px solid var(--line);
+    }
+    nav a span { color: #657d75; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+    nav a:hover { background: #f5faf7; }
+    nav a:focus-visible { outline-offset: -3px; }
+    nav a[aria-current] {
+      color: var(--green);
+      background: #ecf9f2;
+      font-weight: 600;
+      border-left-color: #0a986b;
+      border-radius: 0 9px 9px 0;
+    }
+    nav a[aria-current] span { color: inherit; }
+    .intro { font-size: 1.125rem; line-height: 1.7; color: #324b43; }
+    section { margin-top: 36px; }
+    section + section { padding-top: 34px; border-top: 1px solid var(--line); }
+    h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 13px;
+      font-size: 1.625rem;
+      line-height: 1.25;
+      letter-spacing: -.03em;
+      margin-bottom: 16px;
+    }
+    h2 span {
+      align-self: flex-start;
+      min-width: 34px;
+      border-radius: 10px;
+      text-align: center;
+      color: var(--green);
+      background: var(--mint);
+      font: 700 1.0625rem/34px var(--display);
+      letter-spacing: 0;
+    }
+    p + p, ul, ul + p, dl, dl + p { margin-top: 14px; }
+    ul { padding-left: 1.35em; }
+    li::marker { color: #169469; }
+    ul li { padding-left: .2em; }
+    ul li + li { margin-top: 5px; }
+    .external { display: inline-block; font-weight: 600; }
+    .external svg { vertical-align: -.12em; width: 1em; height: 1em; margin-left: .2em; }
+    dl {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      gap: 8px 24px;
+      padding: 22px 26px;
+      background: #f0faf5;
+      border-radius: 14px;
+    }
+    dt { font-weight: 600; color: var(--ink); }
+    footer { border-top: 1px solid var(--line); padding-block: 24px 32px; }
+    .back { text-decoration: none; }
+    footer span { font: 700 1.0625rem var(--display); color: var(--ink); }
+    @media (max-width: 940px) {
+      .layout { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; }
+      nav { position: static; max-height: none; overflow: visible; }
+      details { border: 1px solid var(--line); border-radius: 12px; }
+      .contents-title { margin: 0; display: flex; padding: 13px 17px; }
+      nav ol { padding: 0 16px 16px; }
+      .hero-inner { padding-block: 42px; }
+      .puzzle { margin-right: 0; }
+    }
+    @media (max-width: 680px) {
+      body { font-size: 1rem; }
+      .wrap { width: calc(100% - 40px); }
+      .topbar { padding-block: 14px; }
+      .brand { font-size: 1.25rem; gap: 8px; }
+      .brand svg { width: 35px; height: 35px; }
+      .print { padding: 9px 12px; font-size: .875rem; gap: 7px; }
+      .hero-inner { padding-block: 34px; position: relative; }
+      h1 { font-size: clamp(1.75rem, 7.7vw, 2.8rem); line-height: 1.11; }
+      .puzzle { width: 38%; position: absolute; top: 50%; right: -2%; margin: 0; transform: translateY(-65%); }
+      .date { font-size: .875rem; margin-top: 21px; }
+      .layout { gap: 24px; padding-block: 24px 34px; }
+      .contents-title { font-size: 1rem; }
+      .intro { font-size: 1.05rem; }
+      h2 { font-size: 1.35rem; gap: 10px; margin-bottom: 13px; }
+      h2 span { font-size: 1rem; min-width: 29px; line-height: 29px; border-radius: 8px; }
+      section { margin-top: 28px; }
+      section + section { padding-top: 27px; }
+      dl { grid-template-columns: 1fr; gap: 1px; padding: 18px; }
+      dd + dt { margin-top: 10px; }
+    }
+    @media (max-width: 360px) {
+      .wrap { width: calc(100% - 32px); }
+      .puzzle { display: none; }
+      h1 { font-size: 2.125rem; }
+      .print { padding: 8px; }
+    }
+    @media print {
+      @page { margin: 15mm; }
+      body { font: 11pt/1.5 Arial, sans-serif; color: #111; }
+      .wrap { width: 100%; }
+      header.row, .print, .puzzle, nav, footer.row, .icon { display: none; }
+      .layout, .hero-inner { display: block; padding: 0; }
+      .hero { background: none; border: none; margin-bottom: 18pt; }
+      h1 { font-size: 23pt; }
+      h1 span { display: inline; }
+      .date { margin-top: 8pt; }
+      .intro { font-size: inherit; }
+      section, section + section { margin-top: 14pt; padding-top: 0; border: none; break-inside: avoid; }
+      ul li + li { margin-top: 2pt; }
+      h2 { font-size: 15pt; margin-bottom: 6pt; break-after: avoid; display: block; }
+      h2 span { font: inherit; }
+      h2 span::after { content: "."; }
+      p, ul, dl { break-inside: avoid; }
+      p:has(+ ul), p:has(+ dl) { break-after: avoid; }
+      p + p, ul, ul + p, dl, dl + p { margin-top: 6pt; }
+      dl { padding: 0; background: none; grid-template-columns: max-content auto; gap: 2pt 12pt; }
+      dd + dt { margin: 0; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="wrap row topbar">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+        <rect x="1" y="3" width="39" height="39" rx="11" fill="#04684c"/>
+        <rect x="1" width="39" height="39" rx="11" fill="#07976b"/>
+        <path d="M9 11.5 14.7 28 20.5 15.6 26.3 28 32 11.5" fill="none" stroke="white" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Word <b>Zenia</b></span>
+    </div>
+    <button class="print" type="button" onclick="window.print()">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 9V3h12v6M6 17H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v7H6zM18 12h.1"/>
+      </svg>
+      Print policy
+    </button>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap row hero-inner">
+        <div>
+          <h1>Privacy Policy <span>for Word Zenia</span></h1>
+          <p class="date">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="3"/>
+              <path d="M7 3v4m10-4v4M3 11h18"/>
+            </svg>
+            <span>Effective Date: <time datetime="2026-12-28">December 28, 2026</time></span>
+          </p>
+        </div>
+        <svg class="puzzle" aria-hidden="true" viewBox="0 0 420 270" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+              <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#0c664c" flood-opacity=".1"/>
+            </filter>
+            <path id="star" d="M0-17Q2-2 16 0 2 2 0 17-2 2-16 0-2-2 0-17Z"/>
+          </defs>
+          <circle cx="215" cy="137" r="127" fill="#d8f4e6"/>
+          <use href="#star" fill="#f7b838" transform="translate(33 80) scale(1.05)"/>
+          <use href="#star" fill="#63c79e" transform="translate(53 54) scale(.52)"/>
+          <use href="#star" fill="#f7b838" transform="translate(395 182) scale(.7)"/>
+          <g stroke="#51ba90" stroke-width="5" stroke-linecap="round" fill="none">
+            <path d="m361 46 8-16m4 25 17-8m-11 22 13 1M54 212l-16 6m23 7-9 12"/>
+          </g>
+          <g transform="translate(210 135) rotate(-7)">
+            <rect x="-150" y="-108" width="300" height="218" rx="24" fill="#bedfce" filter="url(#shadow)"/>
+            <rect x="-150" y="-111" width="300" height="216" rx="24" fill="white" stroke="#deeee6"/>
+            <path d="M-80-82H40" stroke="#0a9d71" stroke-width="34" stroke-linecap="round"/>
+            <path d="M120-82-40 78" stroke="#ffda7c" stroke-width="34" stroke-linecap="round"/>
+            <g fill="#58756c">
+              <text y="-75"><tspan x="-120">A</tspan><tspan x="-80 -40 0 40" fill="white">WORD</tspan><tspan x="80">J</tspan><tspan x="120" fill="#614511">Z</tspan></text>
+              <text y="-35"><tspan x="-120 -80 -40 0 40">PULSY</tspan><tspan x="80" fill="#614511">E</tspan><tspan x="120">B</tspan></text>
+              <text y="5"><tspan x="-120 -80 -40 0">LGUC</tspan><tspan x="40" fill="#614511">N</tspan><tspan x="80 120">TV</tspan></text>
+              <text y="45"><tspan x="-120 -80 -40">ATH</tspan><tspan x="0" fill="#614511">I</tspan><tspan x="40 80 120">QLK</tspan></text>
+              <text y="85"><tspan x="-120 -80">YF</tspan><tspan x="-40" fill="#614511">A</tspan><tspan x="0 40 80 120">MSOR</tspan></text>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="wrap layout">
+      <nav aria-label="Policy sections">
+        <details open>
+          <summary class="contents-title">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/>
+            </svg>
+            On this page
+            <svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <ol>
+            <li><a href="#about"><span>01</span>About Word Zenia</a></li>
+            <li><a href="#information"><span>02</span>Information We Collect</a></li>
+            <li><a href="#admob"><span>03</span>Google AdMob</a></li>
+            <li><a href="#firebase"><span>04</span>Firebase Analytics</a></li>
+            <li><a href="#children"><span>05</span>Children's Privacy</a></li>
+            <li><a href="#third-party"><span>06</span>Third-Party Services</a></li>
+            <li><a href="#security"><span>07</span>Data Security</a></li>
+            <li><a href="#login"><span>08</span>No Login Required</a></li>
+            <li><a href="#changes"><span>09</span>Changes to This Privacy Policy</a></li>
+            <li><a href="#contact"><span>10</span>Contact Us</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <article aria-label="Word Zenia privacy policy">
+        <p class="intro">Welcome to Word Zenia! We respect your privacy and are committed to protecting users' information. This Privacy Policy explains how our Word Search Game collects, uses, and handles information.</p>
+
+        <section id="about">
+          <h2><span>1</span> About Word Zenia</h2>
+          <p>Word Zenia is a word search puzzle game where players find English words related to different categories such as Animals, Nature, and other interesting topics.</p>
+          <p>The game does not require users to create an account or log in.</p>
+        </section>
+
+        <section id="information">
+          <h2><span>2</span> Information We Collect</h2>
+          <p>Word Zenia does not directly collect personal information such as names, phone numbers, or email addresses.</p>
+          <p>However, some information may be collected automatically by third-party services, including:</p>
+          <ul>
+            <li>Device information.</li>
+            <li>Advertising identifiers.</li>
+            <li>App usage and gameplay information.</li>
+            <li>App performance and crash data.</li>
+          </ul>
+        </section>
+
+        <section id="admob">
+          <h2><span>3</span> Google AdMob</h2>
+          <p>We use Google AdMob to display advertisements in our application.</p>
+          <p>Google AdMob may collect certain information, such as device identifiers and advertising-related information, to serve and measure advertisements.</p>
+          <p>We configure advertising services according to applicable children's privacy requirements.</p>
+          <p>For more information, please visit:<br>
+            <a class="external" href="https://policies.google.com/privacy">https://policies.google.com/privacy<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a>
+          </p>
+        </section>
+
+        <section id="firebase">
+          <h2><span>4</span> Firebase Analytics</h2>
+          <p>We use Google Firebase Analytics to understand how users interact with Word Zenia.</p>
+          <p>Firebase Analytics may collect:</p>
+          <ul>
+            <li>App usage information.</li>
+            <li>Gameplay events.</li>
+            <li>Device and app information.</li>
+            <li>App performance information.</li>
+          </ul>
+          <p>This information helps us improve the game's features and user experience.</p>
+          <p>Firebase Privacy Information:<br>
+            <a class="external" href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14m0-9H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a>
+          </p>
+        </section>
+
+        <section id="children">
+          <h2><span>5</span> Children's Privacy</h2>
+          <p>Word Zenia is a family-friendly word puzzle game that may be played by children.</p>
+          <p>We do not knowingly collect personal information directly from children.</p>
+          <p>We take children's privacy seriously and aim to comply with applicable children's privacy laws and Google Play Families policies.</p>
+          <p>Advertisements shown in the app are configured according to applicable requirements for child users.</p>
+        </section>
+
+        <section id="third-party">
+          <h2><span>6</span> Third-Party Services</h2>
+          <p>Word Zenia uses the following third-party services:</p>
+          <ul>
+            <li>Google AdMob – For displaying advertisements.</li>
+            <li>Google Firebase Analytics – For app analytics and usage measurement.</li>
+          </ul>
+          <p>These third-party services may process information according to their own privacy policies.</p>
+        </section>
+
+        <section id="security">
+          <h2><span>7</span> Data Security</h2>
+          <p>We take reasonable steps to protect information associated with our application. However, no electronic transmission or storage method can guarantee complete security.</p>
+        </section>
+
+        <section id="login">
+          <h2><span>8</span> No Login Required</h2>
+          <p>Word Zenia does not require users to register, create an account, or log in to play the game.</p>
+        </section>
+
+        <section id="changes">
+          <h2><span>9</span> Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy from time to time. Any updates will be published on this page with a revised effective date.</p>
+        </section>
+
+        <section id="contact">
+          <h2><span>10</span> Contact Us</h2>
+          <p>If you have any questions about this Privacy Policy, please contact us:</p>
+          <dl>
+            <dt>App Name:</dt><dd>Word Zenia</dd>
+            <dt>Developer Name:</dt><dd>easyryt</dd>
+            <dt>Contact Email:</dt><dd><a href="mailto:developer.easyryt@gmail.com">developer.easyryt@gmail.com</a></dd>
+          </dl>
+          <p>By using Word Zenia, you acknowledge this Privacy Policy.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="wrap row">
+    <span>Word Zenia</span>
+    <a class="back" href="#top">Back to top
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+    </a>
+  </footer>
+
+  <script>
+    const contents = document.querySelector('details');
+    const compact = matchMedia('(max-width: 940px)');
+    const links = Array.from(contents.querySelectorAll('a'));
+    const sections = links.map(link => document.querySelector(link.hash));
+
+    function updateMenu() {
+      contents.open = !compact.matches;
+    }
+    function highlightSection() {
+      const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const destination = sections.findIndex(section => '#' + section.id === location.hash);
+      let index = sections.length - 1;
+      if (atEnd) {
+        if (destination >= 0 && sections[destination].getBoundingClientRect().top >= 0) {
+          index = destination;
+        }
+      } else {
+        while (index > 0 && sections[index].getBoundingClientRect().top > 80) index--;
+      }
+      const current = contents.querySelector('[aria-current]');
+      if (current !== links[index]) {
+        current?.removeAttribute('aria-current');
+        links[index].setAttribute('aria-current', 'location');
+      }
+    }
+    updateMenu();
+    compact.addEventListener('change', updateMenu);
+    contents.addEventListener('click', event => {
+      if (compact.matches && event.target.closest('a')) contents.open = false;
+    });
+    highlightSection();
+    window.addEventListener('scroll', highlightSection, { passive: true });
+    window.addEventListener('hashchange', highlightSection);
+    window.addEventListener('resize', highlightSection);
+  </script>
+</body>
+</html>
